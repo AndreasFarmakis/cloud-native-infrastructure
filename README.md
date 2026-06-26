@@ -459,7 +459,6 @@ The deployment was validated by verifying:
 * Real credentials are not included in the repository.
 * Local domains require manual `hosts` configuration.
 * Order API is internal-only and does not expose a public ingress.
-* Keycloak is included for future SSO support but is not used in the final event-processing flow.
 
 ---
 
